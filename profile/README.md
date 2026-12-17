@@ -2,8 +2,6 @@
 
 ![ZelApi](https://zelapi.eu.cc/og/default.png)
 
-# ZelApi
-
 **A developer-focused API platform** — simple, reliable, easy-to-integrate APIs for modern applications.
 
 [![Website](https://img.shields.io/badge/Website-zelapi.eu.cc-0A0A0A?style=for-the-badge)](https://zelapi.eu.cc)
