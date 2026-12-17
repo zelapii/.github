@@ -1,38 +1,67 @@
-![ZelApi Image](/assets/zelapi.png)
+<div align="center">
+
+![ZelApi](https://zelapi.eu.cc/og/default.png)
+
+# ZelApi
+
+**A developer-focused API platform** — simple, reliable, easy-to-integrate APIs for modern applications.
+
+[![Website](https://img.shields.io/badge/Website-zelapi.eu.cc-0A0A0A?style=for-the-badge)](https://zelapi.eu.cc)
+[![Docs](https://img.shields.io/badge/Docs-zelapi.eu.cc%2Fdocs-0A0A0A?style=for-the-badge)](https://zelapi.eu.cc/docs)
+
+</div>
 
 ## About ZelApi
 
-Welcome to **ZelApi** — a developer focused API platform designed to provide simple, reliable, and easy to integrate APIs for modern applications.
+Welcome to **ZelApi** — a developer-focused API platform designed to provide simple, reliable, and easy-to-integrate APIs for modern applications.
 
-Whether you're building a website, application, automation, or other developer projects, ZelApi provides a collection of APIs and developer tools to help you build faster.
+Whether you're building a website, an application, an automation, or other developer projects, ZelApi provides a collection of APIs and developer tools to help you build faster.
 
-Explore our documentation and get started with ZelApi:
-
-- [API Guides](https://zelapi.eu.cc/developer/guides/api)
-- [SDK Documentation](https://zelapi.eu.cc/developer/sdk)
-- [Rate Limits](https://zelapi.eu.cc/legal/rate-limits)
-
-<h3>Getting started</h3>
+## Getting started
 
 Start building with ZelApi using our developer guides.
 
-- Read the [API Guides](https://zelapi.eu.cc/developer/guides/api)
-- Explore the [SDK Documentation](https://zelapi.eu.cc/developer/sdk)
-- Learn about our [Rate Limits](https://zelapi.eu.cc/legal/rate-limits)
+- Read the [API Guides](https://zelapi.eu.cc/docs)
+- Explore the [SDK Documentation](https://zelapi.eu.cc/docs/quickstart)
+- Learn about our [Rate Limits](https://zelapi.eu.cc/docs/rate-limits)
 
-<h3>Legal</h3>
+The API is OpenAI-compatible, so any OpenAI SDK works by pointing its base URL at `https://zelapi.eu.cc/v1`:
+
+```bash
+curl https://zelapi.eu.cc/v1/chat/completions \
+  -H "Authorization: Bearer $ZELAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "<model-id>",
+    "messages": [{ "role": "user", "content": "Hello from ZelApi!" }]
+  }'
+```
+
+Browse the live model catalogue at [`GET /v1/models`](https://zelapi.eu.cc/v1/models), or create a key in the [console](https://app.zelapi.eu.cc/dashboard).
+
+## Powered by
+
+<p>
+  <a href="https://bihost.id">
+    <img src="https://zelapi.eu.cc/brand/partners/bihost_mark.png" alt="BiHost" height="16" align="absmiddle" />
+    <b>BiHost</b>
+  </a>
+  &nbsp;·&nbsp; official infrastructure sponsor of ZelApi
+</p>
+
+## Legal
 
 Your privacy and security matter to us. Please review our policies and terms before using ZelApi.
 
 - [Privacy Policy](https://zelapi.eu.cc/legal/privacy)
 - [Terms of Service](https://zelapi.eu.cc/legal/terms)
-- [Rate Limits](https://zelapi.eu.cc/legal/rate-limits)
+- [Rate Limits](https://zelapi.eu.cc/docs/rate-limits)
 
-<h3>Where to find us</h3>
+## Where to find us
 
 Need help with ZelApi or have feedback about our services? We're happy to hear from you.
 
-<div align='center'>
+<div align="center">
 
 <a href="mailto:support@zelapi.eu.cc" target="_blank">
 <img src="https://img.shields.io/badge/Email-support%40zelapi.eu.cc-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" style="margin-bottom: 5px;"/>
@@ -47,5 +76,3 @@ Need help with ZelApi or have feedback about our services? We're happy to hear f
 </a>
 
 </div>
-
-<br>
